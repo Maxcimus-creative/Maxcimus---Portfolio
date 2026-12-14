@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#17172d"/>
+<path d="M0 700L350 350l180 180 210-270 460 440v200H0z" fill="#b92f36" opacity=".8"/>
+<circle cx="870" cy="260" r="120" fill="#e9e7e1" opacity=".18"/>
+<text x="70" y="790" fill="#f5f4f0" font-family="Arial,sans-serif" font-size="44" letter-spacing="10">ADD YOUR PROJECT IMAGE</text>
+</svg>

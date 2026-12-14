@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MAXCIMUS — a multimedia arts portfolio featuring illustration, photography, graphic design, and 3D work.">
+  <meta name="theme-color" content="#0a0b0b">
+  <title>MAXCIMUS — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- MAIN NAVIGATION: Edit the labels or section links here. -->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MAXCIMUS home">MAXCIMUS<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="navMenu" aria-label="Main navigation">
+      <a href="#about">ABOUT</a>
+      <a href="#illustrations">ILLUSTRATION</a>
+      <a href="#photography">PHOTOGRAPHY</a>
+      <a href="#graphic-design">GRAPHIC DESIGN</a>
+      <a href="#3d-art">3D ART</a>
+      <a href="#other-works">OTHER WORKS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- LANDING ARTWORK: This is your original Canva cover. Replace the file to change it. -->
+    <section class="hero" id="home" aria-label="Portfolio cover">
+      <img class="hero-image" src="assets/maxcimus-cover.webp" alt="MAXCIMUS portfolio cover artwork">
+      <a class="hero-scroll" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <!-- ABOUT: Edit the heading and paragraph directly in this section. -->
+    <section class="section intro" id="about">
+      <p class="eyebrow">00 — INTRODUCTION</p>
+      <div class="intro-grid">
+        <div>
+          <p class="kicker">MULTIMEDIA ARTIST IN THE MAKING</p>
+          <h1>Ideas into <em>visuals.</em></h1>
+        </div>
+        <div class="intro-copy">
+          <p id="introText">I’m Maxcimus, a Multimedia Arts student and aspiring multimedia artist. I explore visual storytelling through photography, graphic design, digital illustration, and 3D work.</p>
+          <a class="text-link" href="#illustrations">EXPLORE MY WORK <span>↗</span></a>
+        </div>
+      </div>
+      <div class="about-meta">
+        <span>BASED IN THE PHILIPPINES</span>
+        <span>STI COLLEGE LAS PIÑAS</span>
+        <span>ILLUSTRATION · PHOTO · DESIGN · 3D</span>
+      </div>
+    </section>
+
+    <!-- ILLUSTRATIONS: Add/edit projects in the illustrationProjects array in script.js. -->
+    <section class="section work-section" id="illustrations">
+      <div class="section-topline"><p class="eyebrow">01 — DIGITAL ART</p><span class="section-index">01 / 06</span></div>
+      <div class="section-heading">
+        <h2>GRAPHIC <em>ILLUSTRATION.</em></h2>
+        <p>Characters, visual experiments, and stories told through digital illustration.</p>
+      </div>
+      <div class="project-grid" id="illustrationGrid"></div>
+    </section>
+
+    <!-- PHOTOGRAPHY: The post-processed portrait is titled Simple Beauty of Elegance. -->
+    <section class="section work-section photography-section" id="photography">
+      <div class="section-topline"><p class="eyebrow">02 — PHOTOGRAPHY</p><span class="section-index">02 / 06</span></div>
+      <div class="section-heading">
+        <h2>SIMPLE BEAUTY <em>OF ELEGANCE.</em></h2>
+        <p>A collection of moments, details, and ordinary scenes seen from a different perspective.</p>
+      </div>
+      <div class="project-grid" id="photographyGrid"></div>
+    </section>
+
+    <!-- GRAPHIC DESIGN: Add/edit projects in the graphicDesignProjects array in script.js. -->
+    <section class="section work-section" id="graphic-design">
+      <div class="section-topline"><p class="eyebrow">03 — VISUAL COMMUNICATION</p><span class="section-index">03 / 06</span></div>
+      <div class="section-heading">
+        <h2>GRAPHIC <em>DESIGN.</em></h2>
+        <p>Layouts, campaign concepts, branding, and designs made to communicate an idea.</p>
+      </div>
+      <div class="project-grid" id="graphicDesignGrid"></div>
+    </section>
+
+    <!-- 3D ART: Add Maya renders in the threeDProjects array in script.js when ready. -->
+    <section class="section work-section three-d-section" id="3d-art">
+      <div class="section-topline"><p class="eyebrow">04 — THREE-DIMENSIONAL</p><span class="section-index">04 / 06</span></div>
+      <div class="section-heading">
+        <h2>3D <em>WORKS.</em></h2>
+        <p>Modeling, materials, lighting, and experiments created in three-dimensional space.</p>
+      </div>
+      <div class="project-grid" id="threeDGrid"></div>
+      <p class="empty-state" id="threeDEmpty">3D projects will appear here. Add your Autodesk Maya renders in the <code>threeDProjects</code> list inside <code>script.js</code>.</p>
+    </section>
+
+    <!-- OTHER WORKS: Personal experiments and creative projects outside the main categories. -->
+    <section class="section work-section" id="other-works">
+      <div class="section-topline"><p class="eyebrow">05 — EXPERIMENTS & PERSONAL WORK</p><span class="section-index">05 / 06</span></div>
+      <div class="section-heading">
+        <h2>OTHER CREATIVE <em>WORKS.</em></h2>
+        <p>Personal concepts, visual studies, and projects that do not fit into one category.</p>
+      </div>
+      <div class="project-grid" id="otherWorksGrid"></div>
+    </section>
+
+    <!-- CREATIVE STATEMENT: Edit this paragraph in script.js. -->
+    <section class="statement">
+      <p class="eyebrow">A NOTE ON THE PROCESS</p>
+      <h2>EXPERIMENT.<br><em>CREATE. REPEAT.</em></h2>
+      <p id="processText">I learn by observing, experimenting, making mistakes, and refining the details until the work communicates what I intended.</p>
+    </section>
+
+    <!-- ABOUT DETAILS: Edit education, experience, and skills in script.js. -->
+    <section class="section credentials" id="credentials">
+      <div class="section-topline"><p class="eyebrow">06 — BACKGROUND</p><span class="section-index">06 / 06</span></div>
+      <div class="section-heading">
+        <h2>LEARNING IN <em>PROGRESS.</em></h2>
+        <p>The education, experience, and tools that continue to shape my creative practice.</p>
+      </div>
+      <div class="two-columns">
+        <div><h3>EDUCATION</h3><div id="educationList"></div></div>
+        <div><h3>EXPERIENCE & MILESTONES</h3><div id="accoladeList"></div></div>
+      </div>
+      <div class="skills-area"><h3>TOOLS & SKILLS</h3><div class="skill-list" id="skillsList"></div></div>
+    </section>
+
+    <!-- CONTACT: Change your email and social links in script.js. -->
+    <section class="contact" id="contact">
+      <p class="eyebrow">07 — CONTACT</p>
+      <h2>HAVE AN IDEA?<br><em>LET’S MAKE IT.</em></h2>
+      <p id="outroText">Thanks for taking the time to explore my work. I’m open to creative opportunities, collaborations, and learning experiences. If something here caught your eye, let’s talk.</p>
+      <a class="email" id="emailLink" href="mailto:your.email@example.com">YOUR EMAIL ↗</a>
+      <div class="social-links" id="socialLinks"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home">MAXCIMUS<span class="brand-dot">.</span></a>
+    <p>© <span id="year"></span> MAXCIMUS — MADE WITH INTENTION.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- PROJECT DETAILS POP-UP: Opens when any project card is selected. -->
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close project details">×</button>
+    <img id="dialogImage" alt="">
+    <div class="dialog-content">
+      <p class="eyebrow" id="dialogCategory"></p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogDescription"></p>
+      <p class="dialog-tools" id="dialogTools"></p>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
